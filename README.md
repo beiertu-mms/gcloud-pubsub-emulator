@@ -34,6 +34,10 @@ with updated versions of [gcloud](https://cloud.google.com/sdk/gcloud), [OpenJDK
 
 This image is available with gcloud version >= `428.0.0`.
 
+## Supported platforms
+
+The image is published as a multi-platform image for `linux/amd64` and `linux/arm64` from version > `595.0.0`.
+
 ## Usage
 
 To run this image:
