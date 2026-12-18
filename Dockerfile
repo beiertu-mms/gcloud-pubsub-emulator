@@ -17,7 +17,7 @@ RUN apk update \
 
 ################################################################################
 
-FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.0-alpine
+FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.1-alpine
 
 COPY --from=builder /usr/bin/wait-for /usr/bin
 COPY --from=builder /pubsubc/pubsubc   /usr/bin
